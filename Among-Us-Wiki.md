@@ -22,6 +22,7 @@ Among Us uses a dark-coloured theme which is black and the fonts used have contr
 ## Game screens and flow - vunkit
 
 ## User interface - irvin
+The user interface (UI) can be described as cartoon-like
 
 ## Gameplay - bryan
 Join your crewmates in a multiplayer game of teamwork and betrayal!
