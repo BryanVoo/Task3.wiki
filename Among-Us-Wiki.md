@@ -20,6 +20,7 @@ I am 21 years old and i am from Sabah. My hobby is sleeping
 Among Us uses a dark-coloured theme which is black and the fonts used have contrasting colours so users can read the contents easily and comfortable. The audio style is simple whereby sound effects are used for buttons pressed and also during the gameplay. However, this game does not have voice chat so players can only communicate through text.
  
 ## Game screens and flow - vunkit
+[[/Images/Game_Screen_Flow.png | height = 150px]]
 
 ## User interface - irvin
 The user interface (UI) can be described as cartoon-like
