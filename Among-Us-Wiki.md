@@ -37,7 +37,6 @@ While everyone is fixing up the ship, no one can talk to maintain anonymity. Onc
 The assets required to build this game are listed below:
 * Audio - sound effects & background music
 * Sprites - characters
-[[/Images/character.JPG | height = 150px]]
 * Pets - custom pets for players
 [[/Images/pet.JPG]]
 * Costumes - custom costumes for players to change 
