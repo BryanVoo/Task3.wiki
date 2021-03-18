@@ -26,3 +26,8 @@ Among Us uses a dark-coloured theme which is black and the fonts used have contr
 ## Gameplay - bryan
 
 ## Assets
+The assets required to build this game are listed below:
+* Audio
+* Images
+* Sprites
+* Textures
