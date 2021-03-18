@@ -36,9 +36,10 @@ While everyone is fixing up the ship, no one can talk to maintain anonymity. Onc
 ## Assets
 The assets required to build this game are listed below:
 * Audio - sound effects & background music
-[[Images/costume.JPG]]
+
 * Sprites - characters
 * Pets - custom pets for players
 * Costumes - custom costumes for players to change 
+[[Images/costume.JPG]]
 * Background - 3 themes (The Sked, Polus, Mira HQ)
 * Animations - death animation (gun, knife stab, neck snap)
