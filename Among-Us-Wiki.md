@@ -1,18 +1,19 @@
 # Welcome to the Among Us wiki!
 
 ## Team and Title Details - bryan
+[[Images/bryan_image.jpeg | height = 50px]]
 Bryan Voo Khai Qi 101220689
-[[Images/bryan_image.jpeg]]
 I am 21 years old and i am from Sabah. My hobby is sleeping
 
+[[Images/emily_image.png | height = 50px]]
 Emily Hong Boon Xuan 101220757
-[[Images/emily_image.png]]
 
+[[Images/Irvin_image.jpeg | height = 50px]]
 Irvin Jamesson James Pieng 101219302
-[[Images/Irvin_image.jpeg]]
 
+[[Images/vunkit_image.jpeg | height = 50px]]
 Leung Vun Kit 101219865
-[[Images/vunkit_image.jpeg]]
+
 ## Overview of the gameplay - emily
 **Among Us** is an American science-fiction murder mystery game developed and published by Innersloth on June 15, 2018 for iOS and Android, and on August 18, 2018 for PC at Steam. The game follows a group of Crewmates who have An Impostor among them. The Impostor's goal is to Sabotage their ship and kill everyone. The Crewmates will have to complete a list of tasks to win. The target platforms of this game include iOS, Android & also XBox One. 
 
