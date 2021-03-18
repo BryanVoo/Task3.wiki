@@ -34,25 +34,25 @@ One crewmate has been replaced by a parasitic shapeshifter. Their goal is to eli
 While everyone is fixing up the ship, no one can talk to maintain anonymity. Once a body is reported, the surviving crew will openly debate who they think The Impostor is. The Impostor's goal is to pretend that they are a member of the crew. If The Impostor is not voted off, everyone goes back to maintaining the ship until another body is found. If The Impostor is voted off, the crew wins!
 
 [[/Images/dead.jfif | height = 150px]]
-###When a crew member found a dead body
+### When a crew member found a dead body
 [[/Images/Emergency_Meeting.jpg| height = 150px]]
-###When a crew member wants to have an emergency meeting
+### When a crew member wants to have an emergency meeting
 [[/Images/kill.jpg | height = 150px]]
-###When a imposter kill crew member 
+### When a imposter kill crew member 
 [[/Images/meeting.jpg | height = 150px]]
-###When all the crew members are voting who is the imposter 
+### When all the crew members are voting who is the imposter 
 
-##Some of the Tasks that the crew members need to do
-##Connect the wires
+## Some of the Tasks that the crew members need to do
+## Connect the wires
 [[/Images/task1.jfif | height = 150px]]
-###The crew member needs to connect the wire according to it's colour
-##Swipe card
+### The crew member needs to connect the wire according to it's colour
+## Swipe card
 [[/Images/task2.jpg | height = 150px]]
-###The crew member needs to swipe the card in the card reader in a correct speed
+### The crew member needs to swipe the card in the card reader in a correct speed
 
-##File transfer
+## File transfer
 [[/Images/task3.jpg | height = 150px]]
-###The crew member needs to wait for the files to finish transfer
+### The crew member needs to wait for the files to finish transfer
 
 ## Assets
 The assets required to build this game are listed below:
