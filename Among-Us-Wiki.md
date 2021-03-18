@@ -1,4 +1,16 @@
 # Welcome to the Among Us wiki!
+Bryan Voo Khai Qi 101220689
+[[Images/bryan_image.jpeg]]
+I am 21 years old and i am from Sabah. My hobby is sleeping
+
+Emily Hong Boon Xuan 101220757
+[[Images/emily_image.png]]
+
+Irvin Jamesson James Pieng 101219302
+[[Images/Irvin_image.jpeg]]
+
+Leung Vun Kit 101219865
+[[Images/vunkit_image.jpeg]]
 
 ## Team and Title Details - bryan
 
