@@ -37,7 +37,7 @@ While everyone is fixing up the ship, no one can talk to maintain anonymity. Onc
 When a crew member found a dead body
 [[/Image/Emergency_Meeting.JPG| height = 150px]]
 When a crew member wants to have an emergency meeting
-[[/Image/kill.JPG | height = 150px]]
+[[/Image/kill.jpg | height = 150px]]
 When a imposter kill crew member 
 [[/Image/meeting.JPG | height = 150px]]
 When all the crew members are voting who is the imposter 
@@ -51,7 +51,7 @@ Swipe card
 The crew member needs to swipe the card in the card reader in a correct speed
 
 File transfer
-[[Image/task3.jpg | height = 150px]]
+[[/Image/task3.jpg | height = 150px]]
 The crew member needs to wait for the files to finish transfer
 
 ## Assets
