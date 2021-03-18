@@ -1,17 +1,17 @@
 # Welcome to the Among Us wiki!
 
 ## Team and Title Details 
-[[Images/bryan_image.jpeg | height = 150px]]
+[[/Images/bryan_image.jpeg | height = 150px]]
 ### Bryan Voo Khai Qi 101220689
 I am 21 years old and i am from Sabah. My hobby is sleeping
 
-[[Images/emily_image.png | height = 150px]]
+[[/Images/emily_image.png | height = 150px]]
 ### Emily Hong Boon Xuan 101220757
 
-[[Images/Irvin_image.jpeg | height = 150px]]
+[[/Images/Irvin_image.jpeg | height = 150px]]
 ### Irvin Jamesson James Pieng 101219302
 
-[[Images/vunkit_image.jpeg | height = 150px]]
+[[/Images/vunkit_image.jpeg | height = 150px]]
 ### Leung Vun Kit 101219865
 
 ## Overview of the gameplay
@@ -39,11 +39,12 @@ The assets required to build this game are listed below:
 * Sprites - characters
 [[/Images/character.JPG | height = 150px]]
 * Pets - custom pets for players
-[[Images/pet.JPG]]
+[[/Images/pet.JPG]]
 * Costumes - custom costumes for players to change 
-[[Images/costume.JPG]]
+[[/Images/costume.JPG]]
 * Background - 3 themes (The Sked, Polus, Mira HQ)
-[[Images/the_sked.JPG]]
-[[Images/polus.JPG]]
-[[Images/mira_hq.JPG]]
+[[/Images/the_sked.JPG]]
+[[/Images/polus.JPG]]
+[[/Images/mira_hq.JPG]]
 * Animations - death animation (gun, knife stab, neck snap)
+[[/Images/animation.JPG]]
