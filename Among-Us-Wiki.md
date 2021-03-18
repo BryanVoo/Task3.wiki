@@ -39,11 +39,11 @@ The assets required to build this game are listed below:
 * Sprites - characters
 [[/Images/character.JPG | height = 150px]]
 * Pets - custom pets for players
-[[Images/pets.JPG]]
+[[Images/pet.JPG]]
 * Costumes - custom costumes for players to change 
 [[Images/costume.JPG]]
 * Background - 3 themes (The Sked, Polus, Mira HQ)
 [[Images/the_sked.JPG]]
 [[Images/polus.JPG]]
-[[Images/mira_hqe.JPG]]
+[[Images/mira_hq.JPG]]
 * Animations - death animation (gun, knife stab, neck snap)
