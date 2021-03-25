@@ -10,22 +10,23 @@ I am 21 years old and i am from Sabah. My hobby is sleeping
 
 [[/Images/Irvin_image.jpeg | height = 150px]]
 ### Irvin Jamesson James Pieng 101219302
+I am Irvin. I am 23 years old and I like pizza
 
 [[/Images/vunkit_image.jpeg | height = 150px]]
 ### Leung Vun Kit 101219865
-
+These are the team members that is working on this game. The title of the game is Among Us. 
 ## Overview of the gameplay
 **Among Us** is an American science-fiction murder mystery game developed and published by Innersloth on June 15, 2018 for iOS and Android, and on August 18, 2018 for PC at Steam. The game follows a group of Crewmates who have An Impostor among them. The Impostor's goal is to Sabotage their ship and kill everyone. The Crewmates will have to complete a list of tasks to win. The target platforms of this game include iOS, Android & also XBox One. 
 
 Among Us uses a dark-coloured theme which is black and the fonts used have contrasting colours so users can read the contents easily and comfortable. The audio style is simple whereby sound effects are used for buttons pressed and also during the gameplay. However, this game does not have voice chat so players can only communicate through text.
  
-## Game screens and flow - vunkit
+## Game screens and flow
 [[/Images/Game_Screen_Flow.PNG]]
 
-## User interface - irvin
+## User interface
 The user interface (UI) can be described as cartoon-like
 
-## Gameplay - bryan
+## Gameplay
 Join your crewmates in a multiplayer game of teamwork and betrayal!
 
 Play online or over local wifi with 4-10 players as you attempt to hold your spaceship together and return back to civilization. But beware...as there may be an alien impostor aboard!
