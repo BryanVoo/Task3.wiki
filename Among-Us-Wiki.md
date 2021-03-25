@@ -24,7 +24,7 @@ Among Us uses a dark-coloured theme which is black and the fonts used have contr
 [[/Images/Game_Screen_Flow.PNG]]
 
 ## User interface
-The user interface (UI) can be described as cartoon-like
+The user interface (UI) can be described as cartoon-like and simple as the game style has been drawn that way. There is also continuing design elements within the user interface between each menu. there is also audio sound effects when transitioning through menu to indicate that action has been made
 
 ## Gameplay
 Join your crewmates in a multiplayer game of teamwork and betrayal!
